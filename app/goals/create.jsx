@@ -47,7 +47,7 @@ const styles = StyleSheet.create({
   },
   button: {
     padding: 18,
-    backgroundColor: '#1aa1d6ff',
+    backgroundColor: '#18948eff',
     color: 'white',
     borderRadius: 8,
   }
